@@ -1,0 +1,1 @@
+some more detailed notes about logging
